@@ -1,0 +1,15 @@
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\bin\Debug\net8.0\Meaditor pattern.exe
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\bin\Debug\net8.0\Meaditor pattern.deps.json
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\bin\Debug\net8.0\Meaditor pattern.runtimeconfig.json
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\bin\Debug\net8.0\Meaditor pattern.dll
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\bin\Debug\net8.0\Meaditor pattern.pdb
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.AssemblyInfoInputs.cache
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.AssemblyInfo.cs
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.csproj.CoreCompileInputs.cache
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.sourcelink.json
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.dll
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\refint\Meaditor pattern.dll
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.pdb
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\Meaditor pattern.genruntimeconfig.cache
+C:\Users\Obed\Desktop\.net\C#_Ejer\Patrones de diseño\Mediator\Meaditor pattern\Meaditor pattern\obj\Debug\net8.0\ref\Meaditor pattern.dll

@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|c:\\users\\obed\\desktop\\.net\\c#_ejer\\patrones de dise\u00F1o\\mediator\\meaditor pattern\\meaditor pattern\\chatmediador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|solutionrelative:meaditor pattern\\chatmediador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|c:\\users\\obed\\desktop\\.net\\c#_ejer\\patrones de dise\u00F1o\\mediator\\meaditor pattern\\meaditor pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|solutionrelative:meaditor pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|c:\\users\\obed\\desktop\\.net\\c#_ejer\\patrones de dise\u00F1o\\mediator\\meaditor pattern\\meaditor pattern\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|solutionrelative:meaditor pattern\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|c:\\users\\obed\\desktop\\.net\\c#_ejer\\patrones de dise\u00F1o\\mediator\\meaditor pattern\\meaditor pattern\\ichatmediador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B149F850-732D-416F-AB01-17A733924A15}|Meaditor pattern\\Meaditor pattern.csproj|solutionrelative:meaditor pattern\\ichatmediador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\Usuario.cs",
+              "RelativeDocumentMoniker": "Meaditor pattern\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\Usuario.cs",
+              "RelativeToolTip": "Meaditor pattern\\Usuario.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T20:01:26.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatMediador.cs",
+              "DocumentMoniker": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\ChatMediador.cs",
+              "RelativeDocumentMoniker": "Meaditor pattern\\ChatMediador.cs",
+              "ToolTip": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\ChatMediador.cs",
+              "RelativeToolTip": "Meaditor pattern\\ChatMediador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:32:40.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IChatMediador.cs",
+              "DocumentMoniker": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\IChatMediador.cs",
+              "RelativeDocumentMoniker": "Meaditor pattern\\IChatMediador.cs",
+              "ToolTip": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\IChatMediador.cs",
+              "RelativeToolTip": "Meaditor pattern\\IChatMediador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:30:04.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\Program.cs",
+              "RelativeDocumentMoniker": "Meaditor pattern\\Program.cs",
+              "ToolTip": "C:\\Users\\Obed\\Desktop\\.net\\C#_Ejer\\Patrones de dise\u00F1o\\Mediator\\Meaditor pattern\\Meaditor pattern\\Program.cs",
+              "RelativeToolTip": "Meaditor pattern\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:43:17.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
